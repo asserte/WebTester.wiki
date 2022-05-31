@@ -10,6 +10,6 @@ Selenium WebDriver and Browser drivers are already included in WebTester
 4. You are all set!
 
 # Running Tests
-[@TestScripts](https://github.com/asserte/WebTester/blob/main/src/main/java/com/test/scripts/testScripts/TestScripts.java) here is example scripts, which you can try out.
+[@TestScripts](https://github.com/asserte/WebTester/blob/main/src/main/java/com/test/scripts/testScripts/TestScripts.java) here are example scripts, which you can try out.
 We are using JUnit, so you can run whole suite by right-clicking anywhere in TestScripts and selecting Run (IntelliJ) or Run as > JUnit Test (Eclipse)
 Same can be done for individual tests.
